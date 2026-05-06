@@ -47,7 +47,7 @@ RetinaGuard addresses these gaps by combining QWK, AUROC, threshold optimization
 Outputs are saved in the `outputs/` directory for full reproducibility.
 
 ```bash
-git clone https://github.com/Vinayk393/RetinaGuard.git
+git clone https://github.com/Dhathresh007/RetinaGuard.git
 cd RetinaGuard
 pip install -r requirements.txt
 
@@ -204,7 +204,7 @@ python src/run_experiment.py --config configs/your_new_config.yaml
 ### 1. Clone
 
 ```bash
-git clone https://github.com/Vinayk393/RetinaGuard.git
+git clone https://github.com/Dhathresh007/RetinaGuard.git
 cd RetinaGuard
 ```
 
